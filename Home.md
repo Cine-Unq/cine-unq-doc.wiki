@@ -6,6 +6,7 @@
 
 # Repositorios
 - [Frontend](https://github.com/Cine-Unq/cine-unq-frontend) 
+- [Backend](https://github.com/Cine-Unq/cine-unq-backend)
 - [Documentación](https://github.com/Cine-Unq/cine-unq-doc)
 
 # Backlog
