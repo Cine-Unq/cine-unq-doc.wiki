@@ -18,5 +18,5 @@
 - Bootstrap
 - Java
 - Springboot
-- MYSQl
+- MySQL
 
