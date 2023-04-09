@@ -15,6 +15,8 @@
 
 # Stack Tecnológico
 - React Js
+- Bootstrap
 - Java
 - Springboot
+- MYSQl
 
