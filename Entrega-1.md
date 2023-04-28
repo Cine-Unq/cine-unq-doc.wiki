@@ -12,3 +12,4 @@
 * Modal de error en el front
 
 # Casos de uso
+![Casos de Uso Cine E1 UNQ drawio](https://user-images.githubusercontent.com/37816764/235265767-0fc1059b-654b-4f16-b3a8-eb0778f41d9d.png)
