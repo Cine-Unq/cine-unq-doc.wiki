@@ -13,7 +13,7 @@
 * Tests de frontend
 
 # Casos de uso
-![Casos de Uso Cine E2 UNQ drawio](https://github.com/Cine-Unq/cine-unq-doc/assets/37816764/ad94d29b-8b10-4894-a4a6-20f6d9e53114)
+![Casos de Uso Cine E2 UNQ drawio](https://github.com/Cine-Unq/cine-unq-doc/assets/37816764/2a5a9bf3-6d0b-446f-b357-8f5831d5b7b5)
 
 * **Registro y Login** : Tanto el cliente como el admin pueden registrarse y loguearse a la página.
 * **Visualizacion Cartelera** : Tanto el usuario como el admin pueden ver las peliculas disponibles , y reservar-comprar las entradas para una funcion.
