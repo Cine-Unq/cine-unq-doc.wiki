@@ -18,6 +18,6 @@
 
 * **Login** : El usuario se desea loguear y el sistema procede a logearlo si corresponde.
 * **Visualizacion Cartelera** : Cuando el usuario esta logeado , el sistema procede a mostrarle en el home las peliculas disponibles.
-* **Registrar asistencia cliente** : Si el admin desea registrar la asistencia de un cliente a una funcion , el sistema le visualiza los asientos correspondientes a ese cliente de la funcion a la que asiste para que el admin realize la tarea.
-* **Crear una sala con su distribucion de asientos** : Si el admin desea crear una sala con una distribucion de asientos personalizable , el sistema en base a ciertos parametros le visualiza una posible distribucion de los asientos para que el admin pueda modificarlo.
-* **Crear una funcion de una pelicula** : Si el admin desea crear una funcion de una pelicula, el sistema espera ciertos parametros del admin para crear la funcion correspondiente a una pelicula en una sala.
+* **Registrar asistencia cliente** : Si el admin desea registrar la asistencia de un cliente a una funcion , el sistema le visualizara los asientos correspondientes  a la compra del cliente para que el admin registre la asistencia.
+* **Crear una sala con su distribucion de asientos** : Si el admin desea crear una sala con una distribucion de asientos personalizable , el sistema en base a ciertos parametros le visualizara una posible distribucion de los asientos que es modificable.
+* **Crear una funcion de una pelicula** : Si el admin desea crear una funcion de una pelicula, el sistema espera ciertos parametros para la creacion de la misma correspondiente a una pelicula en una sala.
